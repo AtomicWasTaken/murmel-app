@@ -1,0 +1,28 @@
+name: Fehler melden
+description: Etwas klappt nicht so, wie es soll
+labels: [bug]
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was kam heraus, was hättest du erwartet? Bitte keine privaten Diktate einfügen, das hier ist öffentlich.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Mac, Linux (X11), Linux (Wayland)]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version von Murmel
+      description: Steht unter Einstellungen › Allgemein.
+  - type: input
+    id: umgebung
+    attributes:
+      label: Betriebssystem
+      placeholder: macOS 26.1, Arch mit GNOME, Ubuntu 24.04 …
