@@ -38,6 +38,7 @@ Ein echtes Ergebnis vom Mac. Im Verlauf steht zu jedem Diktat, was Murmel geänd
 | | Mac | Linux |
 | --- | :---: | :---: |
 | In jeder App diktieren, Deutsch und Englisch | ✓ | ✓ |
+| Oberfläche auf Deutsch oder Englisch, hell oder dunkel | ✓ | ✓ |
 | Füllwörter streichen, Satzzeichen setzen | ✓ | ✓ |
 | Wörterbuch für Namen und Fachbegriffe | ✓ | ✓ |
 | Snippets: ein Stichwort sagen, ganzen Text bekommen | ✓ | ✓ |
@@ -97,7 +98,7 @@ Danach einmal ab- und wieder anmelden, die Datei starten, die **rechte Strg-Tast
 | | Mac | Linux |
 | --- | --- | --- |
 | Diktieren | <kbd>fn</kbd> halten | <kbd>Strg rechts</kbd> halten |
-| Freihändig | doppelt tippen | doppelt tippen |
+| Freihändig | <kbd>fn</kbd> <kbd>Leertaste</kbd> | <kbd>Strg rechts</kbd> <kbd>Leertaste</kbd> |
 | Befehl geben | <kbd>fn</kbd> <kbd>⌃</kbd> halten | <kbd>Strg rechts</kbd> <kbd>Strg links</kbd> halten |
 | Markierten Text umschreiben | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | |
 | Abbrechen | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
