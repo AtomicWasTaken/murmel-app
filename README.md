@@ -29,7 +29,7 @@
 
 | Gesagt | Geschrieben |
 | --- | --- |
-| Hallo Jonas, ~~ähm,~~ wir treffen uns am ~~Dienstag, äh, nein, am~~ Mittwoch um 10 Uhr. Kannst du~~, ähm, kannst du~~ bitte die Unterlagen mitbringen? Und~~, äh,~~ sag Mia Bescheid, dass~~, dass~~ sie auch kommen soll. | Hallo Jonas, wir treffen uns am Mittwoch um 10 Uhr. Kannst du bitte die Unterlagen mitbringen? Und sag Mia Bescheid, dass sie auch kommen soll. |
+| Hallo Jonas, <del>ähm,</del> wir treffen uns am <del>Dienstag, äh, nein, am</del> Mittwoch um 10 Uhr. Kannst du<del>, ähm, kannst du</del> bitte die Unterlagen mitbringen? Und<del>, äh,</del> sag Mia Bescheid, dass<del>, dass</del> sie auch kommen soll. | Hallo Jonas, wir treffen uns am Mittwoch um 10 Uhr. Kannst du bitte die Unterlagen mitbringen? Und sag Mia Bescheid, dass sie auch kommen soll. |
 
 Ein echtes Ergebnis vom Mac. Im Verlauf steht zu jedem Diktat, was Murmel geändert hat.
 
