@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.21: Verbessern klappt jetzt auch in Discord unter Linux (2026-12-28)
+
+- Behoben: Linux: Murmel merkt jetzt auch in Discord, VS Code, Slack und Terminals, wenn du ein Diktat von Hand verbesserst. Diese Apps verraten ihren Text nicht, deshalb verfolgt Murmel dort nach dem Einfügen bis zu zwei Minuten lang deine Tasten. Gespeichert wird nur das geänderte Diktat.
+- Besser: Linux: Der Befehl zum Einrichten heißt jetzt auch --setup, das Rückgängigmachen auch --remove.
+- Behoben: Mac: Im Verlauf wird „Von dir verbessert“ nicht mehr abgeschnitten.
+
 ## 1.0.20: Murmel merkt, was du änderst (2026-12-28)
 
 - Neu: Verbesserst du ein Diktat von Hand, zeigt dir Murmel kurz, dass es die Änderung bemerkt hat. Im Verlauf steht dann der verbesserte Text mit dem Hinweis „Von dir verbessert“.

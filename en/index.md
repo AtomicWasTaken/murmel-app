@@ -19,14 +19,12 @@ Free. For macOS 26 on Apple silicon, also for Linux (x86_64, arm64). https://ato
 
 ## Keys
 
-- **Hold fn:** Dictate
-- **fn Space:** Keep talking hands-free
-- **fn ⌃:** Give a command or change the last dictation
-- **⌃⌘U:** Rewrite selected text
-- **⌃⌘V:** Paste the last dictation again
-- **⌃⌘M:** Note window
-
-On Linux: right Ctrl instead of fn, left Ctrl instead of ⌃, and Super instead of ⌘.
+- **Dictate:** Hold, talk, let go. The text appears where your cursor is. Mac: fn. Linux: Ctrl right.
+- **Go hands-free:** Let go and keep talking. Press the dictation key once more to finish. Mac: fn + Space. Linux: Ctrl right + Space.
+- **Give a command:** Hold and say what should happen. “Make it shorter” changes your last dictation. Mac: fn + ⌃. Linux: Ctrl right + Ctrl left.
+- **Rewrite:** Select text, press, pick one: shorter, more formal, or as a list. Mac: ⌃ + ⌘ + U. Linux: Ctrl + Super + U.
+- **Paste again:** Puts your last dictation in another place. Mac: ⌃ + ⌘ + V. Linux: Ctrl + Super + V.
+- **Take a note:** Opens a small window for anything that doesn’t have a place yet. Mac: ⌃ + ⌘ + M. Linux: Ctrl + Super + M.
 
 ## Questions and answers
 
@@ -48,7 +46,7 @@ German and English are set up, and Murmel detects which one you are speaking. Yo
 
 ### Does it really work in every app?
 
-Murmel can insert text almost anywhere except in password fields. Picking up names from the window and learning new words work in apps that share their text with the accessibility features. Changing the last dictation doesn’t work in terminals.
+Murmel can insert text almost anywhere except in password fields. Picking up names from the window and learning new words work in apps that share their text with the accessibility features. On Linux, Murmel also learns in other apps such as Discord by following your keys for up to two minutes after inserting. Changing the last dictation doesn’t work in terminals.
 
 ### Why does it need permissions?
 

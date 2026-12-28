@@ -8,13 +8,20 @@ Stand: 28. Dezember 2026 · https://atomicwastaken.github.io/murmel-app/mac/
 
 1. [Murmel.dmg](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg) laden, öffnen und Murmel in „Programme“ ziehen.
 2. Murmel starten. Die App ist nicht von Apple beglaubigt, deshalb blockiert macOS sie beim ersten Mal. Klick unter **Systemeinstellungen → Datenschutz & Sicherheit** auf **Dennoch öffnen**.
-3. Mikrofon und Bedienungshilfen freigeben, **fn** halten und losreden.
+3. Mikrofon und Bedienungshilfen freigeben, fn halten und losreden.
 
 ## Was du brauchst
 
-Einen Mac mit Apple Silicon und macOS 26 oder neuer. Das genaue Modell für die Spracherkennung ist 574 MB groß, das schnelle 190 MB. Es wird einmal geladen, danach geht das Diktieren ohne Internet.
+- **macOS 26** oder neuer
+- **Apple Silicon** also ein Mac mit M-Chip
+- **574 MB** für das genaue Modell, das schnelle braucht 190 MB
+
+Das Modell für die Spracherkennung wird einmal geladen. Danach geht das Diktieren ohne Internet.
 
 ## Was Murmel aus deinen Worten macht
+
+- **Gesagt:** Hallo Jonas, ähm, wir treffen uns am Dienstag, äh, nein, am Mittwoch um 10 Uhr. Kannst du, ähm, kannst du bitte die Unterlagen mitbringen? Und, äh, sag Mia Bescheid, dass, dass sie auch kommen soll.
+- **Geschrieben:** Hallo Jonas, wir treffen uns am Mittwoch um 10 Uhr. Kannst du bitte die Unterlagen mitbringen? Und sag Mia Bescheid, dass sie auch kommen soll.
 
 - **Füllwörter weg:** Ähm und Äh fallen heraus, Punkt und Komma kommen dazu.
 - **Versprecher weg:** Aus „am Dienstag, nein, am Mittwoch“ wird „am Mittwoch“. Das übernimmt eine KI auf deinem Mac.
@@ -28,16 +35,14 @@ Dein Mac hat schon eine eigene Diktierfunktion. Reicht sie dir, brauchst du Murm
 
 ## Die wichtigsten Tasten
 
-| Taste | Wirkung |
-| --- | --- |
-| fn halten | Diktieren |
-| fn und Leertaste | Freihändig weiterreden |
-| fn und ⌃ halten | Befehl geben oder letztes Diktat ändern |
-| ⌃⌘U | Markierten Text umschreiben |
-| ⌃⌘V | Letztes Diktat noch mal einfügen |
-| Esc | Abbrechen |
+- **fn:** Halten und diktieren
+- **fn + Leertaste:** Freihändig weiterreden
+- **fn + ⌃:** Halten und einen Befehl geben oder das letzte Diktat ändern
+- **⌃ + ⌘ + U:** Markierten Text umschreiben
+- **⌃ + ⌘ + V:** Letztes Diktat noch mal einfügen
+- **Esc:** Abbrechen
 
-Statt fn gehen auch die rechte ⌥-Taste, die rechte ⌘-Taste oder eine Maustaste.
+Statt fn gehen auch ⌥ oder ⌘ rechts von der Leertaste, oder eine Maustaste.
 
 ## Bleibt das privat?
 
@@ -46,4 +51,4 @@ Ja. Erkannt und aufgeräumt wird auf deinem Mac. Es gibt kein Konto und keine St
 ## Weiterlesen
 
 - [Diktieren unter Linux](https://atomicwastaken.github.io/murmel-app/linux/)
-- [Murmel und Wispr Flow im Vergleich](https://atomicwastaken.github.io/murmel-app/wispr-flow-alternative/)
+- [Alternative zu Wispr Flow](https://atomicwastaken.github.io/murmel-app/wispr-flow-alternative/)

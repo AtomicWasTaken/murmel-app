@@ -1,6 +1,6 @@
 # Diktieren unter Linux
 
-> Murmel bringt Spracheingabe in jede Linux-App. Du hältst die rechte Strg-Taste, redest, lässt los, und der Text steht am Cursor.
+> Murmel bringt Spracheingabe in jede Linux-App. Du hältst Strg rechts, redest, lässt los, und der Text steht am Cursor.
 
 Stand: 28. Dezember 2026 · https://atomicwastaken.github.io/murmel-app/linux/
 
@@ -11,21 +11,27 @@ Murmel ist ein AppImage, also eine einzige Datei. Leg sie zuerst dorthin, wo sie
 ```sh
 curl -LO https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-x86_64.AppImage
 chmod +x murmel-linux-x86_64.AppImage
-./murmel-linux-x86_64.AppImage --einrichten
+./murmel-linux-x86_64.AppImage --setup
 ```
 
-Danach einmal ab- und wieder anmelden, die Datei starten, die **rechte Strg-Taste** halten und losreden.
+Danach einmal ab- und wieder anmelden, die Datei starten, Strg rechts halten und losreden.
 
 - **ARM:** Nimm die [Datei für aarch64](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-aarch64.AppImage).
 - **Ubuntu und Debian:** Bei jeder [Version](https://github.com/AtomicWasTaken/murmel-app/releases/latest) liegt auch ein `.deb`. Es meldet Updates nur, statt sie zu installieren.
 
 ## Was du brauchst
 
-Eine Distribution mit glibc ab 2.39, zum Beispiel Arch, Fedora oder Ubuntu ab 24.04, auf x86_64 oder arm64. Murmel läuft unter X11 und über XWayland auch unter Wayland. Eine Grafikkarte hilft über Vulkan, ist aber keine Pflicht.
+- **glibc 2.39** oder neuer, zum Beispiel Arch, Fedora oder Ubuntu ab 24.04
+- **x86_64, arm64** beides geht
+- **X11, Wayland** unter Wayland über XWayland
+
+Eine Grafikkarte hilft über Vulkan, ist aber keine Pflicht.
 
 ## Wichtig: die Gruppe input
 
-`--einrichten` nimmt dich in die Gruppe `input` auf. Sonst bemerkt Murmel die Diktattaste nicht. **Das gilt dann für alle Programme, die du startest:** Jedes davon könnte deine Tastatur mitlesen. Mit `--einrichten --entfernen` machst du es rückgängig.
+> `--setup` nimmt dich in die Gruppe `input` auf. Sonst bemerkt Murmel die Diktattaste nicht. **Das gilt dann für alle Programme, die du startest:** Jedes davon könnte deine Tastatur mitlesen.
+>
+> Mit `--setup --remove` machst du es rückgängig.
 
 ## Was unter Wayland anders ist
 
@@ -40,17 +46,14 @@ Eine Distribution mit glibc ab 2.39, zum Beispiel Arch, Fedora oder Ubuntu ab 24
 
 ## Die wichtigsten Tasten
 
-| Taste | Wirkung |
-| --- | --- |
-| Strg rechts halten | Diktieren |
-| Strg rechts und Leertaste | Freihändig weiterreden |
-| Strg rechts und Strg links halten | Befehl geben oder letztes Diktat ändern |
-| Strg+Super+U | Markierten Text umschreiben |
-| Strg+Super+V | Letztes Diktat noch mal einfügen |
-| Esc | Abbrechen |
+- **Strg + rechts:** Halten und diktieren
+- **Strg + rechts + Leertaste:** Freihändig weiterreden
+- **Strg + rechts + Strg + links:** Halten und einen Befehl geben oder das letzte Diktat ändern
+- **Strg + Super + U:** Markierten Text umschreiben
+- **Strg + Super + V:** Letztes Diktat noch mal einfügen
+- **Esc:** Abbrechen
 
 ## Weiterlesen
 
 - [Diktieren auf dem Mac](https://atomicwastaken.github.io/murmel-app/mac/)
-- [Murmel und Wispr Flow im Vergleich](https://atomicwastaken.github.io/murmel-app/wispr-flow-alternative/)
-- [Datenschutz](https://atomicwastaken.github.io/murmel-app/datenschutz/)
+- [Alternative zu Wispr Flow](https://atomicwastaken.github.io/murmel-app/wispr-flow-alternative/)

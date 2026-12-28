@@ -6,29 +6,35 @@ Stand: 28. Dezember 2026 · https://atomicwastaken.github.io/murmel-app/wispr-fl
 
 ## Auf einen Blick
 
-|  | Murmel | Wispr Flow |
-| --- | --- | --- |
-| Preis | Kostenlos | Kostenlos mit Wochenlimit, Pro für 15 $ im Monat oder 12 $ im Monat bei jährlicher Zahlung |
-| Spracherkennung | Auf deinem Rechner | In der Cloud |
-| Ohne Internet | Ja, sobald die Modelle geladen sind | Nein |
-| Konto | Keins | Anmeldung beim Einrichten |
-| Systeme | macOS 26 auf Apple Silicon, Linux auf x86_64 und arm64 | Mac, Windows, Linux auf x86_64, iPhone, iPad, Android |
-| Sprachen | Abgestimmt auf Deutsch und Englisch, weitere wählbar | Über 100 |
+Murmel ist von uns. Der Haken steht trotzdem bei dem, was in der Zeile wirklich besser ist.
+
+|  | Murmel | Wispr Flow | Besser |
+| --- | --- | --- | --- |
+| Preis | Kostenlos (Ohne Wortlimit) | 15 $ im Monat (Oder 12 $ bei jährlicher Zahlung. Kostenlos nur mit Wochenlimit) | Murmel |
+| Wo deine Stimme verarbeitet wird | Auf deinem Rechner | In der Cloud | Murmel |
+| Ohne Internet | Geht (Sobald die Modelle geladen sind) | Geht nicht | Murmel |
+| Konto | Keins nötig | Nötig (Anmeldung beim Einrichten) | Murmel |
+| Systeme | Mac und Linux (macOS 26 auf Apple Silicon, Linux auf x86_64 und arm64) | Fast alle (Mac, Windows, Linux auf x86_64, iPhone, iPad, Android) | Wispr Flow |
+| Sprachen | Deutsch und Englisch (Darauf abgestimmt, weitere wählbar) | Über 100 | Wispr Flow |
+| Ältere Rechner | Eher nicht (Die Modelle brauchen Leistung) | Ja (Die Arbeit macht die Cloud) | Wispr Flow |
+| Genauigkeit | Nicht verglichen | Nicht verglichen | Offen |
 
 Quellen: [Preise](https://wisprflow.ai/pricing), [Umgang mit Daten](https://wisprflow.ai/data-controls) und [Linux-Version](https://wisprflow.ai/dictation-blogs/dictation-blogs-linux-speech-to-text) von Wispr Flow, gelesen am 28. Dezember 2026.
 
-## Wann Murmel besser passt
+## Was passt zu dir?
 
-- Deine Aufnahmen sollen deinen Rechner nicht verlassen.
-- Du willst auch im Zug oder Flugzeug diktieren.
-- Du möchtest kein Konto, kein Abo und kein Wortlimit.
-- Du diktierst vor allem Deutsch und Englisch.
+**Nimm Murmel, wenn**
 
-## Wann Wispr Flow besser passt
+- deine Aufnahmen deinen Rechner nicht verlassen sollen.
+- du auch im Zug oder Flugzeug diktieren willst.
+- du kein Konto, kein Abo und kein Wortlimit möchtest.
+- du vor allem Deutsch und Englisch diktierst.
 
-- Du brauchst Windows, iPhone, iPad oder Android.
-- Du sprichst Sprachen, auf die Murmel nicht abgestimmt ist.
-- Dein Rechner ist zu schwach für Modelle, die lokal laufen, oder du hast einen Mac mit Intel-Prozessor.
+**Nimm Wispr Flow, wenn**
+
+- du Windows, iPhone, iPad oder Android brauchst.
+- du Sprachen sprichst, auf die Murmel nicht abgestimmt ist.
+- dein Rechner zu schwach für lokale Modelle ist oder dein Mac einen Intel-Prozessor hat.
 
 ## Was beide können
 
@@ -40,7 +46,7 @@ Murmel ist kostenlos, aber nicht quelloffen. Eine offene Alternative für Mac, W
 
 ## Ausprobieren
 
-- [Murmel auf dem Mac einrichten](https://atomicwastaken.github.io/murmel-app/mac/)
-- [Murmel unter Linux einrichten](https://atomicwastaken.github.io/murmel-app/linux/)
+- [Diktieren auf dem Mac](https://atomicwastaken.github.io/murmel-app/mac/)
+- [Diktieren unter Linux](https://atomicwastaken.github.io/murmel-app/linux/)
 
 Wispr Flow ist eine Marke ihres Inhabers. Murmel hat damit nichts zu tun.

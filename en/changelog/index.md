@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.21: Edits are now noticed in Discord on Linux (2026-12-28)
+
+- Fixed: Linux: Murmel now also notices in Discord, VS Code, Slack and terminals when you correct a dictation by hand. These apps don’t share their text, so Murmel follows your keys there for up to two minutes after inserting. Only the corrected dictation is saved.
+- Improved: Linux: Setting up now also works with --setup, and undoing it with --remove.
+- Fixed: Mac: The history no longer cuts off “Edited by you”.
+
 ## 1.0.20: Murmel notices your edits (2026-12-28)
 
 - New: When you correct a dictation by hand, Murmel briefly shows that it noticed. The history then has the corrected text, marked “Edited by you”.

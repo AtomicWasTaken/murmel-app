@@ -19,14 +19,12 @@ Kostenlos. Für macOS 26 auf Apple Silicon, auch für Linux (x86_64, arm64). htt
 
 ## Tasten
 
-- **fn halten:** Diktieren
-- **fn Leertaste:** Freihändig weiterreden
-- **fn ⌃:** Befehl geben oder letztes Diktat ändern
-- **⌃⌘U:** Markierten Text umschreiben
-- **⌃⌘V:** Letztes Diktat noch mal einfügen
-- **⌃⌘M:** Notizfenster
-
-Unter Linux: rechte Strg-Taste statt fn, linke Strg statt ⌃ und Super statt ⌘.
+- **Diktieren:** Halten, reden, loslassen. Der Text steht dort, wo dein Cursor ist. Mac: fn. Linux: Strg rechts.
+- **Freihändig:** Lass los und rede weiter. Ein Druck auf die Diktiertaste beendet das Diktat. Mac: fn + Leertaste. Linux: Strg rechts + Leertaste.
+- **Befehl geben:** Halten und sagen, was passieren soll. „Mach das kürzer“ ändert dein letztes Diktat. Mac: fn + ⌃. Linux: Strg rechts + Strg links.
+- **Umschreiben:** Text markieren, drücken, wählen: kürzer, förmlicher oder als Liste. Mac: ⌃ + ⌘ + U. Linux: Strg + Super + U.
+- **Noch mal einfügen:** Setzt dein letztes Diktat an einer anderen Stelle ein. Mac: ⌃ + ⌘ + V. Linux: Strg + Super + V.
+- **Notiz:** Öffnet ein kleines Fenster für alles, was noch keinen Platz hat. Mac: ⌃ + ⌘ + M. Linux: Strg + Super + M.
 
 ## Fragen und Antworten
 
@@ -48,7 +46,7 @@ Eingestellt sind Deutsch und Englisch, und Murmel erkennt selbst, welche du gera
 
 ### Klappt es wirklich in jeder App?
 
-Einfügen kann Murmel fast überall, nur nicht in Passwortfelder. Namen aus dem Fenster und das Lernen neuer Wörter funktionieren in Apps, die ihren Text für die Bedienungshilfen freigeben. Das letzte Diktat ändern geht nicht in Terminals.
+Einfügen kann Murmel fast überall, nur nicht in Passwortfelder. Namen aus dem Fenster und das Lernen neuer Wörter funktionieren in Apps, die ihren Text für die Bedienungshilfen freigeben. Unter Linux lernt Murmel auch in anderen Apps wie Discord, indem es nach dem Einfügen bis zu zwei Minuten deine Tasten verfolgt. Das letzte Diktat ändern geht nicht in Terminals.
 
 ### Warum braucht es Freigaben?
 
