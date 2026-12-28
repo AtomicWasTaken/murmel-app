@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.26: Verbesserungen ohne fremde Zeichen (2026-12-28)
+
+- Behoben: Hast du am Ende zwei Wörter durch eins ersetzt, landete manchmal Text aus der nächsten Zeile im Verlauf. Jetzt zählt nur noch, was zum Diktat gehört.
+- Behoben: Linux: Strg + Rücktaste löscht auch mit der rechten Strg-Taste und mit der Feststelltaste als Strg ganze Wörter im Verlauf mit. Bei Wörtern wie „it’s“ rät Murmel nicht mehr.
+
 ## 1.0.25: Die KI gibt nicht mehr so schnell auf (2026-12-28)
 
 - Behoben: Linux: Ist auf deinem System ein Proxy eingerichtet, startete die KI nie. Jetzt spricht Murmel direkt mit ihr.

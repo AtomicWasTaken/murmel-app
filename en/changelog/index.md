@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.26: Edits without stray characters (2026-12-28)
+
+- Fixed: If you replaced two words at the end with one, text from the next line sometimes ended up in the history. Now only what belongs to the dictation counts.
+- Fixed: Linux: Ctrl+Backspace now also counts as deleting a whole word with the right Ctrl key and with Caps Lock set up as Ctrl. With words such as “it’s”, Murmel no longer guesses.
+
 ## 1.0.25: The AI no longer gives up so easily (2026-12-28)
 
 - Fixed: Linux: If your system uses a proxy, the AI never started. Murmel now talks to it directly.
