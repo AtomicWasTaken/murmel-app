@@ -37,16 +37,26 @@ Ein echtes Ergebnis vom Mac. Im Verlauf steht zu jedem Diktat, was Murmel geänd
 
 | | Mac | Linux |
 | --- | :---: | :---: |
-| In jeder App diktieren, Deutsch und Englisch | ✓ | ✓ |
-| Oberfläche auf Deutsch oder Englisch, hell oder dunkel | ✓ | ✓ |
+| In jeder App diktieren, auf Deutsch, Englisch und in weiteren Sprachen | ✓ | ✓ |
+| Beim Sprechen mitlesen | ✓ | ✓ |
 | Füllwörter streichen, Satzzeichen setzen | ✓ | ✓ |
 | Wörterbuch für Namen und Fachbegriffe | ✓ | ✓ |
 | Snippets: ein Stichwort sagen, ganzen Text bekommen | ✓ | ✓ |
 | Per Sprache Apps öffnen, rechnen, im Web suchen | ✓ | ✓ |
-| Versprecher auflösen („Dienstag, nein, Mittwoch“) | ✓ | |
-| Tonfall je App: förmlich, freundlich, knapp | ✓ | |
-| Text markieren und sagen, was anders werden soll | ✓ | |
-| Beim Sprechen mitlesen | ✓ | |
+| Apps per Sprache schließen und ausblenden | ✓ | ✓ ¹ |
+| Ein Diktat noch einmal erkennen, mit anderem Modell oder in anderer Sprache | ✓ | ✓ |
+| In Anrufen stumm, solange du diktierst | ✓ ² | ✓ |
+| Notizfenster, Verlauf und Statistik | ✓ | ✓ |
+| Oberfläche auf Deutsch oder Englisch, hell oder dunkel | ✓ | ✓ |
+| **Mit KI auf deinem Rechner** | | |
+| Versprecher auflösen („Dienstag, nein, Mittwoch“) | ✓ | ✓ |
+| Tonfall je App: förmlich, freundlich, knapp | ✓ | ✓ |
+| Text markieren und sagen, was anders werden soll | ✓ | ✓ |
+| Letztes Diktat ändern: „Mach das kürzer“ | ✓ | ✓ |
+
+¹ Unter X11, Sway und Hyprland. ² In Apps wie Discord und Teams, nicht im Browser.
+
+Die KI ist freiwillig. Auf dem Mac nimmt Murmel Apple Intelligence oder ein geladenes Modell, unter Linux ein geladenes: „Genau“ (5,2 GB, ab 12 GB Arbeitsspeicher) oder „Schnell“ (3,4 GB). Ohne KI bleibt alles aus dem oberen Teil der Tabelle.
 
 <table>
   <tr>
@@ -63,7 +73,7 @@ Ein echtes Ergebnis vom Mac. Im Verlauf steht zu jedem Diktat, was Murmel geänd
 
 ### Mac
 
-Braucht macOS 26 und Apple Silicon. Zum vollständigen Aufräumen und Umschreiben muss Apple Intelligence eingeschaltet sein.
+Braucht macOS 26 und Apple Silicon.
 
 1. [Murmel.dmg](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg) öffnen und Murmel in „Programme“ ziehen.
 2. Murmel starten. Die App ist nicht von Apple beglaubigt, deshalb blockiert macOS sie beim ersten Mal. Unter **Systemeinstellungen → Datenschutz & Sicherheit** auf **Dennoch öffnen** klicken.
@@ -100,19 +110,24 @@ Danach einmal ab- und wieder anmelden, die Datei starten, die **rechte Strg-Tast
 | Diktieren | <kbd>fn</kbd> halten | <kbd>Strg rechts</kbd> halten |
 | Freihändig | <kbd>fn</kbd> <kbd>Leertaste</kbd> | <kbd>Strg rechts</kbd> <kbd>Leertaste</kbd> |
 | Befehl geben | <kbd>fn</kbd> <kbd>⌃</kbd> halten | <kbd>Strg rechts</kbd> <kbd>Strg links</kbd> halten |
-| Markierten Text umschreiben | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | |
+| Letztes Diktat ändern | <kbd>fn</kbd> <kbd>⌃</kbd> halten und „Mach das kürzer“ sagen | <kbd>Strg rechts</kbd> <kbd>Strg links</kbd> halten und „Mach das kürzer“ sagen |
+| Vorlage auf markierten Text | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>U</kbd> |
+| Notizfenster | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>M</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>M</kbd> |
+| Letztes Diktat einfügen | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>V</kbd> |
 | Abbrechen | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
 Die Diktattaste lässt sich umstellen.
 
 ## Was deinen Rechner verlässt
 
-Deine Stimme und deine Texte nicht. Ins Internet geht Murmel nur, um einmal die Sprachmodelle zu laden, nach Updates zu schauen und wenn du eine Websuche diktierst. Die Update-Suche lässt sich in den Einstellungen abschalten.
+Deine Stimme und deine Texte nicht. Ins Internet geht Murmel nur, um die Modelle für Erkennung und KI einmal zu laden, nach Updates zu schauen und wenn du eine Websuche diktierst. Die Update-Suche lässt sich in den Einstellungen abschalten.
+
+Aufnahmen löscht Murmel nach dem Diktat, außer du behältst sie in den Einstellungen für eine Weile.
 
 Neue Versionen lädt Murmel im Hintergrund. Installiert wird nur, was die richtige Unterschrift trägt.
 
 ## Gebaut mit
 
-[whisper.cpp](https://github.com/ggml-org/whisper.cpp) und [Silero VAD](https://github.com/snakers4/silero-vad), auf dem Mac dazu Apples Sprachmodelle und [Sparkle](https://sparkle-project.org), unter Linux [GTK 4](https://gtk.org).
+[whisper.cpp](https://github.com/ggml-org/whisper.cpp), [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Gemma 4 und [Silero VAD](https://github.com/snakers4/silero-vad), auf dem Mac dazu Apples Sprachmodelle und [Sparkle](https://sparkle-project.org), unter Linux [GTK 4](https://gtk.org).
 
 Hier liegen die fertigen Dateien und die Webseite. Der Quellcode ist nicht öffentlich.
