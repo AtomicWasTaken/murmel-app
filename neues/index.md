@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.24: Verbesserungen kommen zuverlässig an (2026-12-28)
+
+- Behoben: Linux: In Discord, Slack, VS Code und ähnlichen Apps ging eine Verbesserung verloren, wenn du danach gleich weitergeschrieben oder neu diktiert hast. Murmel bekommt sie jetzt mit.
+- Besser: Linux: Eingefügte Wörter, Akzente und „Rückgängig“ zählen beim Verbessern jetzt mit. Unter Hyprland und Sway liest Murmel die Markierung auch direkt aus Apps, die über XWayland laufen.
+- Besser: Antwortet eine App kurz nicht, achtet Murmel trotzdem weiter auf deine Verbesserung.
+
 ## 1.0.23: Schreibstile erfinden nichts mehr dazu (2026-12-28)
 
 - Behoben: Beim Anpassen des Tons hängte die KI manchmal einen Satz an, den du nie gesagt hast. Das passiert nicht mehr, und auch kein Wochentag wird mehr vertauscht.

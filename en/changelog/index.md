@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.24: Edits are noticed reliably (2026-12-28)
+
+- Fixed: Linux: In Discord, Slack, VS Code and similar apps, an edit got lost if you kept writing or dictated again right away. Murmel now catches it.
+- Improved: Linux: Pasted words, accents and “Undo” now count when you edit. On Hyprland and Sway, Murmel also reads the selection directly from apps running through XWayland.
+- Improved: If an app doesn’t respond for a moment, Murmel still keeps watching for your edit.
+
 ## 1.0.23: Writing styles no longer make things up (2026-12-28)
 
 - Fixed: When adjusting the tone, the AI sometimes added a sentence you never said. That no longer happens, and weekdays are no longer swapped either.
