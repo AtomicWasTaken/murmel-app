@@ -1,0 +1,26 @@
+# Murmel
+
+> Murmel is a free dictation app for Mac and Linux. Hold a key, talk, let go, and clean text appears in whatever app you are using. Speech recognition and AI run on the user's own computer, not in the cloud.
+
+- Price: free, no account, no word limit. Not open source.
+- Mac: macOS 26 or later on Apple silicon.
+- Linux: glibc 2.39 or later (Arch, Fedora, Ubuntu from 24.04), x86_64 and arm64, X11 and Wayland through XWayland.
+- Not available for Windows, iPhone, or Android.
+- Languages: tuned for German and English, more can be selected.
+- Built with whisper.cpp for speech recognition and optionally Gemma 4 through llama.cpp or Apple Intelligence.
+
+## English
+
+- [Murmel](https://atomicwastaken.github.io/murmel-app/en/index.md): overview, downloads, keys, questions and answers
+- [Dictation on Mac](https://atomicwastaken.github.io/murmel-app/en/mac/index.md): Dictate into any app on your Mac: hold a key, talk, let go. Murmel is free, works without a cloud, and removes ums and slips of the tongue.
+- [Dictation on Linux](https://atomicwastaken.github.io/murmel-app/en/linux/index.md): Voice typing for Linux in any app: Arch, Fedora, Ubuntu, X11 and Wayland. Murmel is free, works without a cloud, and comes as a single file.
+- [Wispr Flow alternative](https://atomicwastaken.github.io/murmel-app/en/wispr-flow-alternative/index.md): An honest comparison of Murmel and Wispr Flow: price, privacy, offline use, platforms, and languages. And when Wispr Flow is the better choice.
+- [Privacy](https://atomicwastaken.github.io/murmel-app/en/privacy/): what data is involved
+
+## Deutsch
+
+- [Murmel](https://atomicwastaken.github.io/murmel-app/index.md): Überblick, Downloads, Tasten, Fragen und Antworten
+- [Diktieren auf dem Mac](https://atomicwastaken.github.io/murmel-app/mac/index.md): So diktierst du auf dem Mac in jede App: Taste halten, reden, loslassen. Murmel ist kostenlos, läuft ohne Cloud und streicht Ähms und Versprecher.
+- [Diktieren unter Linux](https://atomicwastaken.github.io/murmel-app/linux/index.md): Spracheingabe für Linux in jeder App: Arch, Fedora, Ubuntu, X11 und Wayland. Murmel ist kostenlos, läuft ohne Cloud und kommt als eine einzige Datei.
+- [Alternative zu Wispr Flow](https://atomicwastaken.github.io/murmel-app/wispr-flow-alternative/index.md): Murmel und Wispr Flow im ehrlichen Vergleich: Preis, Datenschutz, Offline-Betrieb, Systeme und Sprachen. Und wann Wispr Flow die bessere Wahl ist.
+- [Datenschutz](https://atomicwastaken.github.io/murmel-app/datenschutz/): welche Daten anfallen

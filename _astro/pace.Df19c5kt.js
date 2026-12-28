@@ -1,0 +1,1 @@
+function e(e){return 40+(/\d/.test(e)?2:Math.max(1,e.match(/au|äu|eu|ei|ie|[aeiouyäöü]/gi)?.length??1))*170+(/,$/.test(e)?180:/[.?!]$/.test(e)?300:0)}var t=1e3;export{t as n,e as t};
