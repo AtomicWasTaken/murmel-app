@@ -15,7 +15,7 @@ We make Murmel. The check mark still goes to whichever one is really better in t
 | Offline | Works (Once the models are downloaded) | Doesn’t work | Murmel |
 | Account | Not needed | Needed (Sign-in during setup) | Murmel |
 | Platforms | Mac and Linux (macOS 26 on Apple silicon, Linux on x86_64 and arm64) | Almost all (Mac, Windows, Linux on x86_64, iPhone, iPad, Android) | Wispr Flow |
-| Languages | German and English (Tuned for these, more to choose from) | Over 100 | Wispr Flow |
+| Languages | 6 (Tuned for these, more to choose from) | Over 100 | Wispr Flow |
 | Older computers | Not ideal (The models need some power) | Yes (The cloud does the work) | Wispr Flow |
 | Accuracy | Not compared | Not compared | Open |
 
@@ -28,7 +28,7 @@ Sources: Wispr Flow’s [pricing](https://wisprflow.ai/pricing), [data controls]
 - your recordings should not leave your computer.
 - you want to dictate on a train or a plane, too.
 - you don’t want an account, a subscription, or a word limit.
-- you mostly dictate in German and English.
+- you dictate in English, German, Spanish, French, Italian, or Portuguese.
 
 **Pick Wispr Flow if**
 

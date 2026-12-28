@@ -15,7 +15,7 @@ Murmel ist von uns. Der Haken steht trotzdem bei dem, was in der Zeile wirklich 
 | Ohne Internet | Geht (Sobald die Modelle geladen sind) | Geht nicht | Murmel |
 | Konto | Keins nötig | Nötig (Anmeldung beim Einrichten) | Murmel |
 | Systeme | Mac und Linux (macOS 26 auf Apple Silicon, Linux auf x86_64 und arm64) | Fast alle (Mac, Windows, Linux auf x86_64, iPhone, iPad, Android) | Wispr Flow |
-| Sprachen | Deutsch und Englisch (Darauf abgestimmt, weitere wählbar) | Über 100 | Wispr Flow |
+| Sprachen | 6 (Darauf abgestimmt, weitere wählbar) | Über 100 | Wispr Flow |
 | Ältere Rechner | Eher nicht (Die Modelle brauchen Leistung) | Ja (Die Arbeit macht die Cloud) | Wispr Flow |
 | Genauigkeit | Nicht verglichen | Nicht verglichen | Offen |
 
@@ -28,7 +28,7 @@ Quellen: [Preise](https://wisprflow.ai/pricing), [Umgang mit Daten](https://wisp
 - deine Aufnahmen deinen Rechner nicht verlassen sollen.
 - du auch im Zug oder Flugzeug diktieren willst.
 - du kein Konto, kein Abo und kein Wortlimit möchtest.
-- du vor allem Deutsch und Englisch diktierst.
+- du Deutsch, Englisch, Spanisch, Französisch, Italienisch oder Portugiesisch diktierst.
 
 **Nimm Wispr Flow, wenn**
 

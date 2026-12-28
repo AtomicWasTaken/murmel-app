@@ -42,7 +42,7 @@ Ja, sobald die Sprachmodelle einmal geladen sind. Für die Spracherkennung sind 
 
 ### Welche Sprachen versteht es?
 
-Eingestellt sind Deutsch und Englisch, und Murmel erkennt selbst, welche du gerade sprichst. Weitere Sprachen wählst du in den Einstellungen, das Aufräumen ist aber auf diese beiden abgestimmt.
+Abgestimmt ist Murmel auf Deutsch, Englisch, Spanisch, Französisch, Italienisch und brasilianisches Portugiesisch, auch bei Sprachbefehlen und in der App selbst. Bis zu drei Sprachen stellst du ein, und Murmel erkennt, welche du gerade sprichst. Weitere wie Niederländisch oder Polnisch schreibt es mit, räumt sie aber weniger gründlich auf.
 
 ### Klappt es wirklich in jeder App?
 

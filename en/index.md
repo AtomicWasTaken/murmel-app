@@ -42,7 +42,7 @@ Yes, once the language models are downloaded. Speech recognition takes up to 574
 
 ### Which languages does it understand?
 
-German and English are set up, and Murmel detects which one you are speaking. You can choose more languages in the settings, but the clean-up is tuned for these two.
+Murmel is tuned for English, German, Spanish, French, Italian, and Brazilian Portuguese, including voice commands and the app itself. You can set up to three languages, and Murmel detects which one you are speaking. It also writes others such as Dutch or Polish, but cleans them up less thoroughly.
 
 ### Does it really work in every app?
 

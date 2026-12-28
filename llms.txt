@@ -6,7 +6,7 @@
 - Mac: macOS 26 or later on Apple silicon.
 - Linux: glibc 2.39 or later (Arch, Fedora, Ubuntu from 24.04), x86_64 and arm64, X11 and Wayland through XWayland.
 - Not available for Windows, iPhone, or Android.
-- Languages: tuned for German and English, more can be selected.
+- Languages: tuned for English, German, Spanish, French, Italian, and Brazilian Portuguese; more can be selected.
 - Built with whisper.cpp for speech recognition and optionally Gemma 4 through llama.cpp or Apple Intelligence.
 
 ## English

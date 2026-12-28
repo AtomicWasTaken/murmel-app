@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.23: Writing styles no longer make things up (2026-12-28)
+
+- Fixed: When adjusting the tone, the AI sometimes added a sentence you never said. That no longer happens, and weekdays are no longer swapped either.
+- Improved: When you correct yourself mid-sentence in Spanish, French, Italian or Portuguese, only the right version stays.
+- Fixed: “En camel case” and “main punto swift” now write proper code in these languages too.
+
 ## 1.0.22: Murmel speaks four new languages (2026-12-28)
 
 - New: Murmel is now available in Spanish, French, Italian and Brazilian Portuguese. Choose the language in “Settings → General”, otherwise it follows your system.
