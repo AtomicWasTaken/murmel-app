@@ -1,0 +1,28 @@
+name: Report a bug
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what came out, and what did you expect? Please don't paste private dictations, this is public. German is fine, too.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Mac, Linux (X11), Linux (Wayland)]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Murmel version
+      description: You can find it under Settings › Updates.
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system
+      placeholder: macOS 26.1, Arch with GNOME, Ubuntu 24.04 …

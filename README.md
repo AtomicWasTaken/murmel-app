@@ -1,133 +1,135 @@
 <p align="center">
-  <a href="https://atomicwastaken.github.io/murmel-app/"><img src="bilder/banner.png" alt="Red einfach drauflos" width="100%"></a>
+  <a href="https://atomicwastaken.github.io/murmel-app/en/"><img src="images/banner.png" alt="Just start talking" width="100%"></a>
 </p>
 
 <p align="center">
-  <b>Taste halten, reden, loslassen.</b><br>
-  Murmel schreibt in jeder App mit, streicht Ähms und Versprecher und setzt Punkt und Komma.<br>
-  Auf deinem Rechner, nicht in der Cloud.
+  <b>Hold a key, talk, let go.</b><br>
+  Murmel types along in every app, cuts the ums and slips, and adds the punctuation.<br>
+  On your computer, not in the cloud.
 </p>
 
 <p align="center">
-  <a href="https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg"><img src="bilder/knopf-mac.png" alt="Für den Mac laden" height="52"></a>
+  <a href="https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg"><img src="images/button-mac.png" alt="Download for Mac" height="52"></a>
   &nbsp;
-  <a href="https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-x86_64.AppImage"><img src="bilder/knopf-linux.png" alt="Für Linux laden" height="52"></a>
+  <a href="https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-x86_64.AppImage"><img src="images/button-linux.png" alt="Download for Linux" height="52"></a>
 </p>
 
 <p align="center">
-  <a href="https://atomicwastaken.github.io/murmel-app/">Webseite</a> ·
-  <a href="https://github.com/AtomicWasTaken/murmel-app/releases">Alle Versionen</a> ·
-  <a href="https://github.com/AtomicWasTaken/murmel-app/issues/new/choose">Fehler melden</a>
+  <a href="https://atomicwastaken.github.io/murmel-app/en/">Website</a> ·
+  <a href="https://atomicwastaken.github.io/murmel-app/en/changelog/">What’s new</a> ·
+  <a href="https://github.com/AtomicWasTaken/murmel-app/releases">All versions</a> ·
+  <a href="https://github.com/AtomicWasTaken/murmel-app/issues/new/choose">Report a bug</a> ·
+  <a href="https://atomicwastaken.github.io/murmel-app/">Auf Deutsch</a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="bilder/start-dunkel.png">
-  <img src="bilder/start-hell.png" alt="Murmels Startseite mit dem Verlauf der letzten Diktate">
+  <source media="(prefers-color-scheme: dark)" srcset="images/home-dark.png">
+  <img src="images/home-light.png" alt="Murmel’s home page with the history of recent dictations">
 </picture>
 
-## Aus Gerede wird Text
+## From talk to text
 
-| Gesagt | Geschrieben |
+| Said | Written |
 | --- | --- |
-| Hallo Jonas, <del>ähm,</del> wir treffen uns am <del>Dienstag, äh, nein, am</del> Mittwoch um 10 Uhr. Kannst du<del>, ähm, kannst du</del> bitte die Unterlagen mitbringen? Und<del>, äh,</del> sag Mia Bescheid, dass<del>, dass</del> sie auch kommen soll. | Hallo Jonas, wir treffen uns am Mittwoch um 10 Uhr. Kannst du bitte die Unterlagen mitbringen? Und sag Mia Bescheid, dass sie auch kommen soll. |
+| Hi Jonas. <del>Um,</del> let's meet on <del>Tuesday, I mean</del> Wednesday at 10 AM. Could you<del>, um, could you</del> bring the documents? And <del>uh,</del> let Emma know <del>that, that</del> she should come too. | Hi Jonas. Let's meet on Wednesday at 10 AM. Could you bring the documents? And let Emma know she should come too. |
 
-Ein echtes Ergebnis vom Mac. Im Verlauf steht zu jedem Diktat, was Murmel geändert hat.
+A real result from the Mac. The history shows what Murmel changed in each dictation.
 
-## Was es kann
+## What it can do
 
 | | Mac | Linux |
 | --- | :---: | :---: |
-| In jeder App diktieren, auf Deutsch, Englisch und in weiteren Sprachen | ✓ | ✓ |
-| Beim Sprechen mitlesen | ✓ | ✓ |
-| Füllwörter streichen, Satzzeichen setzen | ✓ | ✓ |
-| Wörterbuch für Namen und Fachbegriffe | ✓ | ✓ |
-| Snippets: ein Stichwort sagen, ganzen Text bekommen | ✓ | ✓ |
-| Per Sprache Apps öffnen, rechnen, im Web suchen | ✓ | ✓ |
-| Apps per Sprache schließen und ausblenden | ✓ | ✓ ¹ |
-| Ein Diktat noch einmal erkennen, mit anderem Modell oder in anderer Sprache | ✓ | ✓ |
-| In Anrufen stumm, solange du diktierst | ✓ ² | ✓ |
-| Notizfenster, Verlauf und Statistik | ✓ | ✓ |
-| Oberfläche auf Deutsch oder Englisch, hell oder dunkel | ✓ | ✓ |
-| **Mit KI auf deinem Rechner** | | |
-| Versprecher auflösen („Dienstag, nein, Mittwoch“) | ✓ | ✓ |
-| Tonfall je App: förmlich, freundlich, knapp | ✓ | ✓ |
-| Text markieren und sagen, was anders werden soll | ✓ | ✓ |
-| Letztes Diktat ändern: „Mach das kürzer“ | ✓ | ✓ |
+| Dictate in every app, in English, German, and more languages | ✓ | ✓ |
+| Read along while you speak | ✓ | ✓ |
+| Remove filler words, add punctuation | ✓ | ✓ |
+| Dictionary for names and technical terms | ✓ | ✓ |
+| Snippets: say a keyword, get the whole text | ✓ | ✓ |
+| Open apps, do math, and search the web by voice | ✓ | ✓ |
+| Quit and hide apps by voice | ✓ | ✓ ¹ |
+| Recognize a dictation again, with another model or in another language | ✓ | ✓ |
+| Muted in calls while you dictate | ✓ ² | ✓ |
+| Note window, history, and statistics | ✓ | ✓ |
+| Interface in English or German, light or dark | ✓ | ✓ |
+| **With AI on your computer** | | |
+| Resolve slips (“Tuesday, no, Wednesday”) | ✓ | ✓ |
+| Tone per app: formal, friendly, concise | ✓ | ✓ |
+| Select text and say what should change | ✓ | ✓ |
+| Change the last dictation: “Make it shorter” | ✓ | ✓ |
 
-¹ Unter X11, Sway und Hyprland. ² In Apps wie Discord und Teams, nicht im Browser.
+¹ On X11, Sway, and Hyprland. ² In apps such as Discord and Teams, not in the browser.
 
-Die KI ist freiwillig. Auf dem Mac nimmt Murmel Apple Intelligence oder ein geladenes Modell, unter Linux ein geladenes: „Genau“ (5,2 GB, ab 12 GB Arbeitsspeicher) oder „Schnell“ (3,4 GB). Ohne KI bleibt alles aus dem oberen Teil der Tabelle.
+The AI is optional. On the Mac, Murmel uses Apple Intelligence or a downloaded model, on Linux a downloaded one: “Accurate” (5.2 GB, from 12 GB of memory) or “Fast” (3.4 GB). Without AI you keep everything in the upper part of the table.
 
 <table>
   <tr>
-    <td width="50%"><img src="bilder/schreibstil.png" alt="Schreibstil für private Nachrichten, E-Mail und Arbeit"></td>
-    <td width="50%"><img src="bilder/umschreiben.png" alt="Vorlagen zum Umschreiben von markiertem Text"></td>
+    <td width="50%"><img src="images/writing-style.png" alt="Writing style for personal messages, email, and work"></td>
+    <td width="50%"><img src="images/rewrite.png" alt="Templates for rewriting selected text"></td>
   </tr>
   <tr>
-    <td align="center">Für jede App der passende Ton</td>
-    <td align="center">Markierten Text umschreiben</td>
+    <td align="center">The right tone for every app</td>
+    <td align="center">Rewrite selected text</td>
   </tr>
 </table>
 
-## Installieren
+## Install
 
 ### Mac
 
-Braucht macOS 26 und Apple Silicon.
+Requires macOS 26 and Apple silicon.
 
-1. [Murmel.dmg](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg) öffnen und Murmel in „Programme“ ziehen.
-2. Murmel starten. Die App ist nicht von Apple beglaubigt, deshalb blockiert macOS sie beim ersten Mal. Unter **Systemeinstellungen → Datenschutz & Sicherheit** auf **Dennoch öffnen** klicken.
-3. Mikrofon und Bedienungshilfen freigeben, <kbd>fn</kbd> halten und losreden.
+1. Open [Murmel.dmg](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/Murmel.dmg) and drag Murmel to Applications.
+2. Start Murmel. The app is not notarized by Apple, so macOS blocks it the first time. Under **System Settings → Privacy & Security**, click **Open Anyway**.
+3. Allow the microphone and Accessibility, hold <kbd>fn</kbd>, and start talking.
 
 ### Linux
 
-Eine einzige Datei für Arch, Fedora, Ubuntu ab 24.04 und andere mit glibc ab 2.39:
+A single file for Arch, Fedora, Ubuntu 24.04 or later, and others with glibc 2.39 or later:
 
 ```sh
 curl -LO https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-x86_64.AppImage
 chmod +x murmel-linux-x86_64.AppImage
-./murmel-linux-x86_64.AppImage --einrichten
+./murmel-linux-x86_64.AppImage --setup
 ```
 
-Danach einmal ab- und wieder anmelden, die Datei starten, die **rechte Strg-Taste** halten und losreden.
+Then log out and back in, start the file, hold the **right Ctrl key**, and start talking.
 
 > [!WARNING]
-> `--einrichten` nimmt dich in die Gruppe `input` auf, sonst bemerkt Murmel die Diktattaste nicht. Das gilt für alle Programme, die du startest: Jedes davon könnte deine Tastatur mitlesen. `--einrichten --entfernen` macht es rückgängig.
+> `--setup` adds you to the `input` group; without it, Murmel can’t notice the dictation key. This applies to every program you start: any of them could read your keyboard. `--setup --remove` undoes it.
 
 <details>
-<summary>Andere Pakete</summary>
+<summary>Other packages</summary>
 
 - **ARM:** [murmel-linux-aarch64.AppImage](https://github.com/AtomicWasTaken/murmel-app/releases/latest/download/murmel-linux-aarch64.AppImage)
-- **Ubuntu und Debian:** ein `.deb` liegt bei jeder [Version](https://github.com/AtomicWasTaken/murmel-app/releases/latest). Es meldet Updates nur, statt sie zu installieren. Eingerichtet wird mit `murmel-einrichten`.
-- **Prüfsummen:** `SHA256SUMS` bei jeder Version.
+- **Ubuntu and Debian:** there is a `.deb` with every [version](https://github.com/AtomicWasTaken/murmel-app/releases/latest). It only tells you about updates instead of installing them. Set it up with `murmel-setup`.
+- **Checksums:** `SHA256SUMS` with every version.
 
 </details>
 
-## Tasten
+## Keys
 
 | | Mac | Linux |
 | --- | --- | --- |
-| Diktieren | <kbd>fn</kbd> halten | <kbd>Strg rechts</kbd> halten |
-| Freihändig | <kbd>fn</kbd> <kbd>Leertaste</kbd> | <kbd>Strg rechts</kbd> <kbd>Leertaste</kbd> |
-| Befehl geben | <kbd>fn</kbd> <kbd>⌃</kbd> halten | <kbd>Strg rechts</kbd> <kbd>Strg links</kbd> halten |
-| Letztes Diktat ändern | <kbd>fn</kbd> <kbd>⌃</kbd> halten und „Mach das kürzer“ sagen | <kbd>Strg rechts</kbd> <kbd>Strg links</kbd> halten und „Mach das kürzer“ sagen |
-| Vorlage auf markierten Text | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>U</kbd> |
-| Notizfenster | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>M</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>M</kbd> |
-| Letztes Diktat einfügen | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd> | <kbd>Strg</kbd> <kbd>Super</kbd> <kbd>V</kbd> |
-| Abbrechen | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
+| Dictate | Hold <kbd>fn</kbd> | Hold <kbd>Right Ctrl</kbd> |
+| Hands-free | <kbd>fn</kbd> <kbd>Space</kbd> | <kbd>Right Ctrl</kbd> <kbd>Space</kbd> |
+| Give a command | Hold <kbd>fn</kbd> <kbd>⌃</kbd> | Hold <kbd>Right Ctrl</kbd> <kbd>Left Ctrl</kbd> |
+| Change the last dictation | Hold <kbd>fn</kbd> <kbd>⌃</kbd> and say “Make it shorter” | Hold <kbd>Right Ctrl</kbd> <kbd>Left Ctrl</kbd> and say “Make it shorter” |
+| Template for selected text | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | <kbd>Ctrl</kbd> <kbd>Super</kbd> <kbd>U</kbd> |
+| Note window | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>M</kbd> | <kbd>Ctrl</kbd> <kbd>Super</kbd> <kbd>M</kbd> |
+| Paste the last dictation | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd> | <kbd>Ctrl</kbd> <kbd>Super</kbd> <kbd>V</kbd> |
+| Cancel | <kbd>Esc</kbd> | <kbd>Esc</kbd> |
 
-Die Diktattaste lässt sich umstellen.
+You can change the dictation key.
 
-## Was deinen Rechner verlässt
+## What leaves your computer
 
-Deine Stimme und deine Texte nicht. Ins Internet geht Murmel nur, um die Modelle für Erkennung und KI einmal zu laden, nach Updates zu schauen und wenn du eine Websuche diktierst. Die Update-Suche lässt sich in den Einstellungen abschalten.
+Not your voice and not your text. Murmel only goes online to download the speech and AI models once, to check for updates, and when you dictate a web search. You can turn off the update check in the settings.
 
-Aufnahmen löscht Murmel nach dem Diktat, außer du behältst sie in den Einstellungen für eine Weile.
+Murmel deletes recordings after each dictation, unless you choose to keep them for a while in the settings.
 
-Neue Versionen lädt Murmel im Hintergrund. Installiert wird nur, was die richtige Unterschrift trägt.
+It downloads new versions in the background and only installs what carries the right signature.
 
-## Gebaut mit
+## Built with
 
-[whisper.cpp](https://github.com/ggml-org/whisper.cpp), [llama.cpp](https://github.com/ggml-org/llama.cpp) mit Gemma 4 und [Silero VAD](https://github.com/snakers4/silero-vad), auf dem Mac dazu Apples Sprachmodelle und [Sparkle](https://sparkle-project.org), unter Linux [GTK 4](https://gtk.org).
+[whisper.cpp](https://github.com/ggml-org/whisper.cpp), [llama.cpp](https://github.com/ggml-org/llama.cpp) with Gemma 4, and [Silero VAD](https://github.com/snakers4/silero-vad), plus Apple’s language models and [Sparkle](https://sparkle-project.org) on the Mac, and [GTK 4](https://gtk.org) on Linux.
 
-Hier liegen die fertigen Dateien und die Webseite. Der Quellcode ist nicht öffentlich.
+This repo holds the finished files and the website. The source code is not public.
