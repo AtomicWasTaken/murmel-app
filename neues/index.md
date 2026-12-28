@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.25: Die KI gibt nicht mehr so schnell auf (2026-12-28)
+
+- Behoben: Linux: Ist auf deinem System ein Proxy eingerichtet, startete die KI nie. Jetzt spricht Murmel direkt mit ihr.
+- Behoben: Kommt das Sprachmodell mit deiner Grafikkarte nicht zurecht, rechnet es auf dem Prozessor weiter, statt aufzugeben. Und braucht es zum Laden länger als eine Minute, lädt es weiter, statt von vorn anzufangen.
+- Neu: Fehlerbericht: Klappt etwas nicht, sicherst du unter „Einstellungen → Allgemein“ eine Datei, die du weitergeben kannst. Darin steht, was Murmel wann in welcher App gemacht hat, aber nie, was du diktierst oder tippst. Von selbst verschickt Murmel nichts.
+
 ## 1.0.24: Verbesserungen kommen zuverlässig an (2026-12-28)
 
 - Behoben: Linux: In Discord, Slack, VS Code und ähnlichen Apps ging eine Verbesserung verloren, wenn du danach gleich weitergeschrieben oder neu diktiert hast. Murmel bekommt sie jetzt mit.

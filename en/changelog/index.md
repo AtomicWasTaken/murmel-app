@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.25: The AI no longer gives up so easily (2026-12-28)
+
+- Fixed: Linux: If your system uses a proxy, the AI never started. Murmel now talks to it directly.
+- Fixed: If the language model can’t cope with your graphics card, it continues on the processor instead of giving up. And if it takes longer than a minute to load, it keeps loading instead of starting over.
+- New: Report: if something goes wrong, save a file under “Settings → General” that you can pass on. It says what Murmel did, when and in which app, but never what you dictate or type. Murmel sends nothing by itself.
+
 ## 1.0.24: Edits are noticed reliably (2026-12-28)
 
 - Fixed: Linux: In Discord, Slack, VS Code and similar apps, an edit got lost if you kept writing or dictated again right away. Murmel now catches it.
