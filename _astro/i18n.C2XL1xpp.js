@@ -1,1 +1,0 @@
-`/murmel-app/`.replace(/\/?$/,`/`);var e=(e,t)=>e===`de`?`„${t}“`:`“${t}”`;export{e as t};

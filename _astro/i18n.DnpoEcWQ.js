@@ -1,0 +1,1 @@
+`/murmel-app/`.replace(/\/?$/,`/`);var e={de:[`„`,`“`],en:[`“`,`”`],es:[`«`,`»`],fr:[`«\xA0`,`\xA0»`],it:[`«`,`»`],pt:[`“`,`”`]},t=(t,n)=>e[t].join(n);export{t};
