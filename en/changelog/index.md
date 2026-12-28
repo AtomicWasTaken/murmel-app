@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.27: A new speech model that mishears less (2026-12-28)
+
+- New: Under “Settings → Recognition” there is now “Most accurate” (2.4 GB). It makes fewer mistakes, especially with background noise, and like everything else it runs only on your computer. Behind it is Cohere Transcribe 2. Your current model stays selected until you switch.
+- New: You can also use it to recognize single dictations in the history again.
+
 ## 1.0.26: Edits without stray characters (2026-12-28)
 
 - Fixed: If you replaced two words at the end with one, text from the next line sometimes ended up in the history. Now only what belongs to the dictation counts.

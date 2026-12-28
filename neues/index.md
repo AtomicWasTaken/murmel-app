@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.27: Ein neues Sprachmodell, das weniger falsch versteht (2026-12-28)
+
+- Neu: Unter „Einstellungen → Erkennung“ gibt es jetzt „Am genauesten“ (2,4 GB). Es macht weniger Fehler, vor allem bei Lärm, und läuft wie alles andere nur auf deinem Rechner. Dahinter steckt Cohere Transcribe 2. Dein bisheriges Modell bleibt eingestellt, bis du wechselst.
+- Neu: Einzelne Diktate kannst du damit im Verlauf auch nachträglich neu erkennen lassen.
+
 ## 1.0.26: Verbesserungen ohne fremde Zeichen (2026-12-28)
 
 - Behoben: Hast du am Ende zwei Wörter durch eins ersetzt, landete manchmal Text aus der nächsten Zeile im Verlauf. Jetzt zählt nur noch, was zum Diktat gehört.
