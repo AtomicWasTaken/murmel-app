@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.20: Murmel merkt, was du änderst (2026-12-28)
+
+- Neu: Verbesserst du ein Diktat von Hand, zeigt dir Murmel kurz, dass es die Änderung bemerkt hat. Im Verlauf steht dann der verbesserte Text mit dem Hinweis „Von dir verbessert“.
+- Besser: „Mach das kürzer“ und „Letztes Diktat einfügen“ benutzen jetzt deinen verbesserten Text.
+
 ## 1.0.19: „Mach das kürzer“ (2026-12-28)
 
 - Neu: Letztes Diktat per Sprache ändern: Sag als Sprachbefehl „Mach das kürzer“ oder „Ersetz Dienstag durch Mittwoch“. Markieren musst du nichts. „Rückgängig“ holt den alten Text zurück.

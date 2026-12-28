@@ -4,6 +4,11 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.20: Murmel notices your edits (2026-12-28)
+
+- New: When you correct a dictation by hand, Murmel briefly shows that it noticed. The history then has the corrected text, marked “Edited by you”.
+- Improved: “Make it shorter” and “Paste last dictation” now use your corrected text.
+
 ## 1.0.19: “Make it shorter” (2026-12-28)
 
 - New: Change your last dictation by voice: as a voice command, say “Make it shorter” or “Replace Tuesday with Wednesday”. No need to select anything. “Undo” brings the old text back.
