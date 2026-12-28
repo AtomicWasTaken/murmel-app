@@ -4,6 +4,12 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.22: Murmel spricht vier neue Sprachen (2026-12-28)
+
+- Neu: Murmel gibt es jetzt auch auf Spanisch, Französisch, Italienisch und brasilianischem Portugiesisch. Die Sprache wählst du unter „Einstellungen → Allgemein“, sonst richtet sie sich nach deinem System.
+- Neu: Sprachbefehle verstehen diese Sprachen auch: Apps öffnen und schließen, rechnen, im Web suchen und das letzte Diktat ändern.
+- Besser: In diesen Sprachen verschwinden jetzt auch Füllwörter, und „nueva línea“ oder „à la ligne“ beginnt eine neue Zeile.
+
 ## 1.0.21: Verbessern klappt jetzt auch in Discord unter Linux (2026-12-28)
 
 - Behoben: Linux: Murmel merkt jetzt auch in Discord, VS Code, Slack und Terminals, wenn du ein Diktat von Hand verbesserst. Diese Apps verraten ihren Text nicht, deshalb verfolgt Murmel dort nach dem Einfügen bis zu zwei Minuten lang deine Tasten. Gespeichert wird nur das geänderte Diktat.
