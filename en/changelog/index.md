@@ -4,6 +4,10 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.29: No more “That didn’t work” in the middle of a dictation (2026-12-29)
+
+- Fixed: Mac: Sometimes the speech recognition in macOS crashes while you speak. Until now, Murmel then gave up on the dictation. Now your downloaded speech model finishes the text on its own.
+
 ## 1.0.28: The capsule also shows in full screen (2026-12-29)
 
 - Fixed: Mac: When dictating in a full-screen app, the capsule sometimes stayed invisible. Now it appears there too.

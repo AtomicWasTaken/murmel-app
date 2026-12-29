@@ -4,6 +4,10 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.29: Kein „Das hat nicht geklappt“ mehr mitten im Diktat (2026-12-29)
+
+- Behoben: Mac: Manchmal stürzt die Spracherkennung von macOS ab, während du sprichst. Bisher brach Murmel das Diktat dann ab. Jetzt schreibt dein geladenes Sprachmodell den Text allein fertig.
+
 ## 1.0.28: Die Kapsel ist auch im Vollbild da (2026-12-29)
 
 - Behoben: Mac: Beim Diktieren in einer Vollbild-App blieb die Kapsel manchmal unsichtbar. Jetzt erscheint sie auch dort.
