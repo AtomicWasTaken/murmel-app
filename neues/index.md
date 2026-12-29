@@ -4,6 +4,10 @@
 
 https://atomicwastaken.github.io/murmel-app/neues/
 
+## 1.0.28: Die Kapsel ist auch im Vollbild da (2026-12-29)
+
+- Behoben: Mac: Beim Diktieren in einer Vollbild-App blieb die Kapsel manchmal unsichtbar. Jetzt erscheint sie auch dort.
+
 ## 1.0.27: Ein neues Sprachmodell, das weniger falsch versteht (2026-12-28)
 
 - Neu: Unter „Einstellungen → Erkennung“ gibt es jetzt „Am genauesten“ (2,4 GB). Es macht weniger Fehler, vor allem bei Lärm, und läuft wie alles andere nur auf deinem Rechner. Dahinter steckt Cohere Transcribe 2. Dein bisheriges Modell bleibt eingestellt, bis du wechselst.

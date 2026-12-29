@@ -4,6 +4,10 @@
 
 https://atomicwastaken.github.io/murmel-app/en/changelog/
 
+## 1.0.28: The capsule also shows in full screen (2026-12-29)
+
+- Fixed: Mac: When dictating in a full-screen app, the capsule sometimes stayed invisible. Now it appears there too.
+
 ## 1.0.27: A new speech model that mishears less (2026-12-28)
 
 - New: Under “Settings → Recognition” there is now “Most accurate” (2.4 GB). It makes fewer mistakes, especially with background noise, and like everything else it runs only on your computer. Behind it is Cohere Transcribe 2. Your current model stays selected until you switch.
