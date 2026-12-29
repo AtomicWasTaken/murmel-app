@@ -1,0 +1,1 @@
+import{t}from"./level.CsU7gMDC.js";document.querySelectorAll(`[data-letters]`).forEach(e=>void t(e));
